@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "actor-clocks"
+version = "0.1.0"
+description = "Each actor on its own clock: bounded clock offsets, sourced time windows and sourced orderings solved exactly as one integer temporal network, with dice-free deterministic sampling. Rust core, Python wheel."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "SuperInstance (Casey DiGennaro)" }]
+keywords = ["temporal", "clock-skew", "constraints", "simulation", "sensors"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/actor-clocks"
+Repository = "https://github.com/SuperInstance/actor-clocks"
+
+[tool.maturin]
+module-name = "actor_clocks"
+features = ["pyo3/extension-module"]
