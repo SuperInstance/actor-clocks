@@ -1,16 +1,18 @@
 [package]
 name = "actor-clocks"
-version = "0.1.1"
+version = "0.1.3"
 edition = "2021"
 rust-version = "1.70"
-license = "MIT"
 description = "Each actor on its own clock: sourced time windows, per-clock offsets known only within a range, and sourced ordering constraints, solved exactly as one integer simple temporal network. Reports exactly which offsets stay consistent, and samples with no dice (radical-inverse points) so the same k gives the same sample anywhere. no_std + alloc."
-readme = "README.md"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/actor-clocks"
+homepage = "https://crates.io/crates/actor-clocks"
 documentation = "https://docs.rs/actor-clocks"
+readme = "README.md"
 keywords = ["temporal", "clock-skew", "constraints", "simulation", "no-std"]
 categories = ["no-std", "date-and-time", "simulation", "algorithms"]
-include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE", "LICENSE-MIT", "LICENSE-APACHE"]
+exclude = ["target"]
 
 [features]
 default = []
